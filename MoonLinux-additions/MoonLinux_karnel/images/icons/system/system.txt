@@ -1,0 +1,6 @@
+- settings.png
+- terminal.png
+- display.png
+- network.png
+- users.png
+- power.png

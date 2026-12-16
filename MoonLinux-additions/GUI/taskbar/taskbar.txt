@@ -1,0 +1,4 @@
+│   │   │   ├── panel-config/
+│   │   │   ├── taskbar-theme/
+│   │   │   ├── system-tray/
+│   │   │   └── launcher-button/

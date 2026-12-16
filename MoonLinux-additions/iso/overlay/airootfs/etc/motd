@@ -1,0 +1,7 @@
+
+  MoonLinux @ISO_VERSION@ - live session (experimental)
+  @HOME_URL@
+
+  Live user: moon (no password, sudo allowed in the live session)
+  To install to disk from a terminal:  sudo archinstall
+

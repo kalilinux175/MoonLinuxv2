@@ -1,0 +1,20 @@
+#!/bin/sh
+# Creates the passwordless live user at boot. Live ISO only (see the .service).
+set -eu
+
+USER_NAME=moon
+
+if ! id "$USER_NAME" >/dev/null 2>&1; then
+  groups=""
+  for g in wheel audio video storage optical input lp; do
+    if getent group "$g" >/dev/null 2>&1; then
+      groups="${groups:+$groups,}$g"
+    fi
+  done
+  useradd -m -G "$groups" -s /usr/bin/zsh -c "MoonLinux Live User" "$USER_NAME"
+  passwd -d "$USER_NAME" >/dev/null
+fi
+
+# passwordless sudo, live session only
+printf '%s ALL=(ALL:ALL) NOPASSWD: ALL\n' "$USER_NAME" >/etc/sudoers.d/10-moon-live
+chmod 0440 /etc/sudoers.d/10-moon-live

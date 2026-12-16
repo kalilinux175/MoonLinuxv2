@@ -1,0 +1,3 @@
+│   │   │   ├── boot-splash.png
+│   │   │   ├── startup-background.png
+│   │   │   └── shutdown-background.png

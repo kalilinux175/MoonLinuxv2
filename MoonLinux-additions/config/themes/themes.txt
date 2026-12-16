@@ -1,0 +1,4 @@
+│   │   ├── MoonLinux.colors
+│   │   ├── icons.conf
+│   │   ├── cursor.conf
+│   │   └── theme-settings.conf

@@ -1,0 +1,13 @@
+[Unit]
+Description=Create MoonLinux live user
+ConditionPathExists=/run/archiso
+After=local-fs.target
+Before=sddm.service display-manager.service systemd-user-sessions.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/bin/moon-live-setup
+
+[Install]
+WantedBy=multi-user.target

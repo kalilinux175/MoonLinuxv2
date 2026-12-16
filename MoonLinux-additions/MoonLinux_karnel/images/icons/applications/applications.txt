@@ -1,0 +1,6 @@
+- browser.png
+- files.png
+- music.png
+- video.png
+- calculator.png
+- software.png

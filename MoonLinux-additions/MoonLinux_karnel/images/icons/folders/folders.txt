@@ -1,0 +1,6 @@
+- folder.png
+- folder-open.png
+- folder-home.png
+- folder-downloads.png
+- folder-documents.png
+- folder-pictures.png

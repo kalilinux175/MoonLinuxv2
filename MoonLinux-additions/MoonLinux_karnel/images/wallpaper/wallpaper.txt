@@ -1,0 +1,3 @@
+│   │   │   ├── default-wallpaper.png
+│   │   │   ├── dark-wallpaper.png
+│   │   │   └── desktop-background.png

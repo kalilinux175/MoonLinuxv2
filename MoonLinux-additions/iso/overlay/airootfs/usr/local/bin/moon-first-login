@@ -1,0 +1,15 @@
+#!/bin/sh
+# Runs once at the first Plasma login: applies the MoonLinux look, then removes
+# its own autostart entry.
+sleep 4
+
+WALL=/usr/share/backgrounds/moonlinux/default-wallpaper.png
+
+if command -v plasma-apply-colorscheme >/dev/null 2>&1; then
+  plasma-apply-colorscheme BreezeDark || true
+fi
+if [ -f "$WALL" ] && command -v plasma-apply-wallpaperimage >/dev/null 2>&1; then
+  plasma-apply-wallpaperimage "$WALL" || true
+fi
+
+rm -f "$HOME/.config/autostart/moonlinux-first-login.desktop"

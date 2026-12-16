@@ -1,0 +1,4 @@
+│   │   ├── kde-plasma/
+│   │   ├── panels/
+│   │   ├── widgets/
+│   │   └── desktop-layout.conf

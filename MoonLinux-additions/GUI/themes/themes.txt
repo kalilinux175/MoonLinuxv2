@@ -1,0 +1,4 @@
+│   │       ├── colors/
+│   │       ├── window-decoration/
+│   │       ├── cursor/
+│   │       └── global-theme/

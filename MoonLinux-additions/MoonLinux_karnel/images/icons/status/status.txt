@@ -1,0 +1,6 @@
+- wifi.png
+- battery.png
+- bluetooth.png
+- volume.png
+- brightness.png
+- lock.png

@@ -1,0 +1,4 @@
+│   │       ├── system/
+│   │       ├── applications/
+│   │       ├── folders/
+│   │       └── status/
